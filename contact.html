@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — TriPlant</title>
+  <meta name="description" content="Get in touch with TriPlant." />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" href="./assets/logo.svg" />
+</head>
+
+
+<body>
+  <main class="contact-wrap">
+    <div class="container">
+      <div class="brand-row" style="margin-bottom:1rem">
+        <a class="brand" href="./index.html">
+          <img src="./assets/logo.svg" width="28" height="28" alt="TriPlant" />
+          <span>TriPlant</span>
+        </a>
+        <a href="./index.html" class="btn btn-ghost">← Home</a>
+      </div>
+
+      <section class="heroish">
+        <h1>Contact TriPlant</h1>
+        <p>Let’s Connect! Have a question about our plants? Need help with your houseplants? Want to share feedback or just say hello? We’d love to hear from you! <br> <br>
+        Your thoughts, suggestions, and questions help us serve you better. Don’t hesitate—reach out today!
+        </p>
+      </section>
+
+
+      <div class="contact-grid">
+        <section class="panel">
+          <h1>Contact us</h1>
+          <p class="meta">We usually reply within 1 business day.</p>
+          <form action="https://api.web3forms.com/submit" method="post" id="contactForm" novalidate>
+           <input type="hidden" name="access_key" value="319ca289-6c9e-497d-8e68-8237305298f5">
+            <label>
+              <span class="label">Name</span>
+              <input type="text" name="name" id="name" required />
+            </label>
+            <label>
+              <span class="label">Email</span>
+              <input type="email" name="email" id="email" required />
+            </label>
+            <label>
+              <span class="label">Message</span>
+              <textarea name="message" id="message" rows="6" required></textarea>
+            </label>
+            <div style="display:flex; justify-content:flex-end; gap:.6rem">
+              <button class="btn btn-primary" type="submit">Send</button>
+            </div>
+          </form>
+          <div id="contactToast" class="toast" role="status" aria-live="polite" aria-atomic="true" style="margin-top:.8rem; display:none"></div>
+        </section>
+        <aside class="panel">
+          <h2>Details</h2>
+          <p>Email: <a href="mailto:hello@triplant.com">hello@triplant.com</a></p>
+          <p>Phone: <a href="tel:+880 17-3330-6735">+880 17-3330-6735</a></p>
+          <p>Address: Khulna, Bangladesh</p>
+          <div class="divider"></div>
+          <p class="meta">Follow us</p>
+          <p>
+            <a href="#" class="btn btn-secondary sm">Facebook</a>
+            <a href="#" class="btn btn-secondary sm">Instagram</a>
+          </p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  
+
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="brand-row">
+        <a class="brand" href="#top">
+          <img src="./assets/logo.svg" width="28" height="28" alt="TriPlant" />
+          <span>TriPlant</span>
+        </a>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About</a>
+        </nav>
+      </div>
+      <div class="smallprint">
+        <p>© 2025 TriPlant. All rights reserved.</p>
+        <p><a href="mailto:hello@triplant.com">hello@triplant.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
